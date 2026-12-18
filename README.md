@@ -43,4 +43,8 @@ Alt + G -> S without releasing alt inbetween places a Generic block Setter
 #### v1.5.0 - 2026-10-10
 * Show filter name on block setters/getters when one is set
 * Added button linking to the community-made Book of Breadboard
-* Simplify and remove rounding in text for accumulator, one shot, threshold and random number
+* Simplify and remove rounding in text for accumulator, one shot, threshold and random number  
+
+#### v1.6.0 - 2026-12-18
+* Support for version 4.4.4
+* List of new keyboard shortcuts now available in-game, in the vanilla "Keyboard Shortcuts" button

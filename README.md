@@ -48,3 +48,6 @@ Alt + G -> S without releasing alt inbetween places a Generic block Setter
 #### v1.6.0 - 2026-12-18
 * Support for version 4.4.4
 * List of new keyboard shortcuts now available in-game, in the vanilla "Keyboard Shortcuts" button
+
+#### v1.6.1 - 2026-12-18
+* Missed that they added a second new breadboard component, added to the layouts
